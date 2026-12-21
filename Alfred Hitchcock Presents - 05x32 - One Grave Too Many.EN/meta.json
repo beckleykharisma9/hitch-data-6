@@ -1,0 +1,20 @@
+{
+  "title": "Alfred Hitchcock Presents - 05x32 - One Grave Too Many.EN",
+  "description": "",
+  "tags": [],
+  "sourceFile": "Alfred Hitchcock Presents - 05x32 - One Grave Too Many.EN.mkv",
+  "segmentTime": 10,
+  "subtitles": [
+    {
+      "id": "default",
+      "lang": "und",
+      "label": "Default",
+      "file": "subs/default.vtt",
+      "sourceFile": "Alfred Hitchcock Presents - 05x32 - One Grave Too Many.EN.srt",
+      "cues": 364,
+      "default": true
+    }
+  ],
+  "posterSource": "ffmpeg-fallback",
+  "createdAt": "2026-12-21T18:34:13Z"
+}
