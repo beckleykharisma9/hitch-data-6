@@ -1,0 +1,20 @@
+{
+  "title": "Alfred Hitchcock Presents - 05x31 - I Can Take Care of Myself.EN",
+  "description": "",
+  "tags": [],
+  "sourceFile": "Alfred Hitchcock Presents - 05x31 - I Can Take Care of Myself.EN.mkv",
+  "segmentTime": 10,
+  "subtitles": [
+    {
+      "id": "default",
+      "lang": "und",
+      "label": "Default",
+      "file": "subs/default.vtt",
+      "sourceFile": "Alfred Hitchcock Presents - 05x31 - I Can Take Care of Myself.EN.srt",
+      "cues": 396,
+      "default": true
+    }
+  ],
+  "posterSource": "ffmpeg-fallback",
+  "createdAt": "2026-12-21T18:32:21Z"
+}
