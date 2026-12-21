@@ -1,0 +1,20 @@
+{
+  "title": "Alfred Hitchcock Presents - 05x29 - The Hero.EN",
+  "description": "",
+  "tags": [],
+  "sourceFile": "Alfred Hitchcock Presents - 05x29 - The Hero.EN.mkv",
+  "segmentTime": 10,
+  "subtitles": [
+    {
+      "id": "default",
+      "lang": "und",
+      "label": "Default",
+      "file": "subs/default.vtt",
+      "sourceFile": "Alfred Hitchcock Presents - 05x29 - The Hero.EN.srt",
+      "cues": 304,
+      "default": true
+    }
+  ],
+  "posterSource": "ffmpeg-fallback",
+  "createdAt": "2026-12-21T18:28:09Z"
+}
