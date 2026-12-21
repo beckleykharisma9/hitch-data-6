@@ -1,0 +1,20 @@
+{
+  "title": "Alfred Hitchcock Presents - 05x18 - Backward, Turn Backward.EN",
+  "description": "",
+  "tags": [],
+  "sourceFile": "Alfred Hitchcock Presents - 05x18 - Backward, Turn Backward.EN.mkv",
+  "segmentTime": 10,
+  "subtitles": [
+    {
+      "id": "default",
+      "lang": "und",
+      "label": "Default",
+      "file": "subs/default.vtt",
+      "sourceFile": "Alfred Hitchcock Presents - 05x18 - Backward, Turn Backward.EN.srt",
+      "cues": 377,
+      "default": true
+    }
+  ],
+  "posterSource": "ffmpeg-fallback",
+  "createdAt": "2026-12-21T18:07:45Z"
+}
