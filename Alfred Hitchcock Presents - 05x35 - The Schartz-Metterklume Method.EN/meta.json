@@ -1,0 +1,20 @@
+{
+  "title": "Alfred Hitchcock Presents - 05x35 - The Schartz-Metterklume Method.EN",
+  "description": "",
+  "tags": [],
+  "sourceFile": "Alfred Hitchcock Presents - 05x35 - The Schartz-Metterklume Method.EN.mkv",
+  "segmentTime": 10,
+  "subtitles": [
+    {
+      "id": "default",
+      "lang": "und",
+      "label": "Default",
+      "file": "subs/default.vtt",
+      "sourceFile": "Alfred Hitchcock Presents - 05x35 - The Schartz-Metterklume Method.EN.srt",
+      "cues": 486,
+      "default": true
+    }
+  ],
+  "posterSource": "ffmpeg-fallback",
+  "createdAt": "2026-12-21T18:38:11Z"
+}
